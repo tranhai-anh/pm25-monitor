@@ -21,7 +21,7 @@ A low-cost air monitor that stands beside a window at home in Quang Yen, Vietnam
 ## How to run
 
 1. Open `may_do_bui_05.ino` in Arduino IDE and install the libraries listed at the top of the file.
-2. Fill in your own WiFi name, WiFi password, ThingSpeak channel number and write API key. **Never upload these to GitHub.**
+2. Fill in your own WiFi name, WiFi password, ThingSpeak channel number and write API key. 
 3. Choose the board "ESP32 Dev Module" and upload. Hold the BOOT button if the upload does not start.
 
 ## Data
